@@ -1,5 +1,5 @@
 ## Anonymous and Identity:
-![Anonymous](https://d.radikal.ru/d16/2003/b4/0fad200787cd.png)
+![Anonymous](https://b.radikal.ru/b00/2005/b9/c43b7fc8d108.png)
 ## Users life:
 ![Users](https://d.radikal.ru/d18/2005/4c/90e66a8a16b5.png)
 ## How customers will use menu:
